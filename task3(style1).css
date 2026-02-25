@@ -1,0 +1,17 @@
+button{
+    /*border and text color to the button*/
+    border:2px solid blue;
+    color:green;
+}
+p{
+    color:brown;
+}
+.one{
+    background-color: goldenrod;
+}
+#demo{
+    border:5px dotted darkmagenta;
+}
+#para{
+    background-color: beige;
+}
